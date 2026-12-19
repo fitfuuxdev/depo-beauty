@@ -993,3 +993,118 @@ textarea.input{min-height:86px;resize:vertical}
 .js .mood-card[data-reveal].is-in,.js .route-card[data-reveal].is-in{opacity:1;transform:none;will-change:auto}
 .mood-card[data-reveal].is-in:hover{transform:translateY(-5px);transition-delay:0s,0s,0s,0s,0s}
 .route-card[data-reveal].is-in:hover{transform:translateY(-4px);transition-delay:0s,0s,0s,0s,0s}
+
+/* skin: depo-beauty */
+/* DEPO BEAUTY — «Бархат и жемчуг»: тёмные сливовые полосы, тонкие рамы, ромбы */
+body.site-depo-beauty{--radius:6px;--accent-deep:#7F3A48;--accent:#C7878C;--deep:#2D171D;--line-strong:#D7BDB2}
+
+/* шапка */
+body.site-depo-beauty .site-header.is-scrolled{background:rgba(248,241,236,.94);box-shadow:0 1px 0 var(--line-strong)}
+body.site-depo-beauty .btn{border-radius:2px;letter-spacing:.04em}
+body.site-depo-beauty .btn-ico{border-radius:50%}
+
+/* заголовки с ромбом */
+body.site-depo-beauty .eyebrow{letter-spacing:.28em;color:var(--accent-deep)}
+body.site-depo-beauty .section-title{letter-spacing:.005em}
+body.site-depo-beauty .sec-head .section-title::after{content:"◆";display:block;margin-top:14px;font-family:var(--font-body);font-size:9px;line-height:1;letter-spacing:0;color:var(--accent-deep)}
+body.site-depo-beauty .script{color:var(--accent-deep)}
+
+/* герой-обложка: строгая рама */
+body.site-depo-beauty .hero--cover .hv-main{border-radius:6px;box-shadow:0 0 0 1px var(--line-strong),0 36px 70px -46px rgba(47,27,33,.55)}
+body.site-depo-beauty .hero--cover .hv-sm-1{border-radius:4px;border:4px solid var(--surface);box-shadow:0 16px 30px -20px rgba(47,27,33,.5)}
+
+/* о студии */
+body.site-depo-beauty .am-main img{border-radius:6px}
+body.site-depo-beauty .am-tag{font-family:var(--font-script);font-size:28px;color:var(--accent-deep)}
+
+/* бегущая строка — тёмная бархатная лента */
+body.site-depo-beauty .marquee{background:var(--deep);padding:30px 0;border-top:1px solid rgba(246,228,225,.14);border-bottom:1px solid rgba(246,228,225,.14)}
+body.site-depo-beauty .mq-t{font-family:var(--font-display);font-weight:400;font-size:clamp(2.2rem,4.6vw,4.2rem);letter-spacing:.01em;color:#F6E4E1}
+body.site-depo-beauty .mq-t--it{font-style:italic;color:#F0BFC4}
+body.site-depo-beauty .mq-t--out{color:transparent;-webkit-text-stroke:1px rgba(246,228,225,.55)}
+body.site-depo-beauty .mq-t--script{font-family:var(--font-script);color:#F1C9C6}
+body.site-depo-beauty .mq-chip{width:clamp(46px,5vw,76px);aspect-ratio:1;border:2px solid rgba(246,228,225,.6);border-radius:50%;box-shadow:none}
+body.site-depo-beauty .mq-star{color:#F0BFC4;animation-duration:16s}
+
+/* услуги — «прейскурант» */
+body.site-depo-beauty .services .tabs{gap:2px 22px;border-bottom:1px solid var(--line-strong)}
+body.site-depo-beauty .tab{padding:8px 2px 12px;border:0;border-radius:0;background:none;font-family:var(--font-display);font-size:clamp(1rem,1.3vw,1.2rem);font-style:italic;font-weight:400;letter-spacing:0}
+body.site-depo-beauty .tab:hover{transform:none;color:var(--accent-deep);border-color:transparent}
+body.site-depo-beauty .tab.is-active{background:none;color:var(--accent-deep);border-bottom:1px solid var(--accent-deep)}
+body.site-depo-beauty .price-panel.is-active{display:block;border-top:2px solid var(--ink);padding-top:6px}
+body.site-depo-beauty .price-row{padding:14px 0;border-bottom:1px solid var(--line)}
+body.site-depo-beauty .price-row:hover{padding-left:6px;color:var(--accent-deep)}
+body.site-depo-beauty .pr-name{font-family:var(--font-display);font-size:17px;font-weight:500}
+body.site-depo-beauty .pr-price{font-family:var(--font-display);font-weight:500;font-size:18px}
+
+/* калькулятор — бархатная вставка */
+body.site-depo-beauty .calc-section{background:var(--deep);color:#F6E4E1;width:min(100% - 28px,1320px);margin-inline:auto;border-radius:24px;padding:clamp(46px,5.6vw,86px) 0}
+body.site-depo-beauty .calc-section .section-title{color:#F6E4E1}
+body.site-depo-beauty .calc-section .section-title::after{color:#F0BFC4}
+body.site-depo-beauty .calc-section .eyebrow{color:#F0BFC4}
+body.site-depo-beauty .calc-section .section-lead{color:rgba(246,228,225,.65)}
+body.site-depo-beauty .calc-item{border-radius:3px;background:rgba(255,250,246,.055);border:1px solid rgba(246,228,225,.16);color:#F8ECE8}
+body.site-depo-beauty .calc-item:hover{border-color:#E4B0B5;transform:translateX(3px)}
+body.site-depo-beauty .calc-item:has(input:checked){background:rgba(199,135,140,.2);border-color:#E4B0B5;color:#fff}
+body.site-depo-beauty .ci-box{border-radius:2px;background:transparent;border-color:rgba(246,228,225,.45)}
+body.site-depo-beauty .calc-item input:checked ~ .ci-box{background:#E4B0B5;border-color:#E4B0B5}
+body.site-depo-beauty .calc-item input:checked ~ .ci-box svg{color:var(--deep)}
+body.site-depo-beauty .ci-price{color:#F1C9C6}
+body.site-depo-beauty .calc-card{background:#3A1E26;border:1px solid rgba(246,228,225,.16);border-radius:6px;box-shadow:0 44px 80px -46px rgba(0,0,0,.9)}
+
+/* галерея — фото в белых паспарту, подписи рукописные */
+body.site-depo-beauty #gallery{background:linear-gradient(180deg,transparent,var(--blush) 14%,var(--blush) 86%,transparent)}
+body.site-depo-beauty .gal{gap:clamp(14px,1.8vw,22px)}
+body.site-depo-beauty .gal-item{border-radius:4px;background:#FFFDF9;padding:10px;border:1px solid var(--line-strong);box-shadow:0 26px 46px -36px rgba(47,27,33,.55)}
+body.site-depo-beauty .gal-item img{border-radius:2px}
+body.site-depo-beauty .gal-item::after{inset:10px;border-radius:2px;opacity:.9;background:linear-gradient(180deg,transparent 58%,rgba(45,23,29,.62))}
+body.site-depo-beauty .gal-item:hover::after{opacity:1}
+body.site-depo-beauty .gal-cap{opacity:1;transform:none;left:20px;right:18px;bottom:18px;font-family:var(--font-script);font-size:20px;font-weight:400;letter-spacing:0}
+body.site-depo-beauty .gal-cap i{width:28px;height:28px;background:rgba(45,23,29,.3)}
+
+/* отзывы — тёмная бархатная полоса */
+body.site-depo-beauty .reviews-section{background:var(--deep);color:#F6E4E1;width:min(100% - 28px,1320px);margin-inline:auto;border-radius:24px;padding:clamp(52px,6vw,92px) 0}
+body.site-depo-beauty .reviews-section .section-title{color:#F6E4E1}
+body.site-depo-beauty .reviews-section .section-title::after{color:#F0BFC4}
+body.site-depo-beauty .reviews-section .eyebrow{color:#F0BFC4}
+body.site-depo-beauty .reviews-section .section-lead{color:rgba(246,228,225,.65)}
+body.site-depo-beauty .reviews-section .review{background:rgba(255,250,246,.06);border:1px solid rgba(246,228,225,.18);border-radius:4px}
+body.site-depo-beauty .reviews-section .review:hover{background:rgba(255,250,246,.1);border-color:rgba(246,228,225,.32);box-shadow:none}
+body.site-depo-beauty .reviews-section .review p{color:#F6E4E1}
+body.site-depo-beauty .reviews-section .r-stars{color:#F1C9C6}
+body.site-depo-beauty .reviews-section .r-src{color:rgba(246,228,225,.55)}
+body.site-depo-beauty .reviews-section .r-q{color:#F0BFC4}
+body.site-depo-beauty .reviews-section .who b{color:#fff}
+body.site-depo-beauty .reviews-section .who small{color:rgba(246,228,225,.55)}
+body.site-depo-beauty .reviews-section .ava{background:rgba(246,228,225,.14);color:#fff}
+body.site-depo-beauty .reviews-section .rail-btn{border:1px solid rgba(246,228,225,.3);background:transparent;color:#F6E4E1;border-radius:50%}
+body.site-depo-beauty .reviews-section .rail-btn:hover{background:#F6E4E1;color:var(--deep);border-color:#F6E4E1}
+body.site-depo-beauty .reviews-section .rail-dot{background:rgba(246,228,225,.3)}
+body.site-depo-beauty .reviews-section .rail-dot.is-on{background:#F1C9C6}
+body.site-depo-beauty .reviews-section .reviews-foot .rating-line{color:rgba(246,228,225,.65)}
+body.site-depo-beauty .reviews-section .reviews-foot .rating-line b{color:#fff}
+
+/* FAQ */
+body.site-depo-beauty .acc{border-top:1px solid var(--ink)}
+body.site-depo-beauty .acc-item{border-bottom:1px solid var(--line)}
+body.site-depo-beauty .acc-q{font-family:var(--font-display);font-size:clamp(1.15rem,1.6vw,1.42rem);letter-spacing:.005em}
+body.site-depo-beauty .acc-q:hover{padding-left:4px}
+body.site-depo-beauty .acc-ico{border-radius:0;border:1px solid var(--line-strong);width:32px;height:32px}
+body.site-depo-beauty .faq-aside-note{border-radius:4px;background:var(--surface);border:1px solid var(--line);border-top:2px solid var(--accent-deep)}
+
+/* запись */
+body.site-depo-beauty .form-card{border-radius:6px;background:#FFFDF9;border:1px solid var(--ink);box-shadow:10px 10px 0 var(--blush-strong);-webkit-backdrop-filter:none;backdrop-filter:none}
+body.site-depo-beauty .input{border-radius:2px;border:1px solid var(--line-strong);background:#fff}
+body.site-depo-beauty .chip{border-radius:2px;border-color:var(--line-strong)}
+body.site-depo-beauty .c-row{border-bottom:1px solid var(--line)}
+
+/* подвал */
+body.site-depo-beauty .site-footer{border-radius:16px 16px 0 0;background:#24131A}
+body.site-depo-beauty .foot-mark{font-family:var(--font-display);font-style:italic;font-weight:400;letter-spacing:.01em}
+body.site-depo-beauty .foot-soc a{border-radius:2px}
+
+@media (max-width:640px){
+  body.site-depo-beauty .calc-section,
+  body.site-depo-beauty .reviews-section{width:100%;border-radius:0}
+  body.site-depo-beauty .form-card{box-shadow:6px 6px 0 var(--blush-strong)}
+}
